@@ -7,7 +7,7 @@ React + Vite + React Router + Framer Motion.
 ## Comands
 
 - `npm install` install dependencies
-- `npm run dev` local server (http://localhost:5173)
+- `npm run dev` local server
 - `npm run build` compile prod /dist
 - `npm run preview` preview build
 
