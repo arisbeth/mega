@@ -15,5 +15,3 @@ React + Vite + React Router + Framer Motion.
 
 - Global Nav: `src/components/Navigation.jsx` Initial Nav: `src/index.css`
 - Style Guide & Design System `:root` de `src/index.css`
-
-#
