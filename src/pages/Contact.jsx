@@ -1,43 +1,27 @@
-import { useState } from 'react'
+import { Link, useParams } from "react-router-dom";
 
 export default function Contact() {
-  const [sent, setSent] = useState(false)
-
-  const onSubmit = (e) => {
-    e.preventDefault()
-    // TODO: conectar con tu servicio de correo (Formspree, EmailJS, backend propio)
-    setSent(true)
-  }
-
   return (
-    <section className="container">
+    <section className="container text-center">
       <h1 className="title">Contacto</h1>
-      <p className="lead">Cuéntanos sobre tu proyecto y te respondemos pronto.</p>
-
-      {sent ? (
-        <p className="notice" role="status">Mensaje enviado. Gracias por escribirnos.</p>
-      ) : (
-        <form className="form" onSubmit={onSubmit}>
-          <label>
-            Nombre
-            <input type="text" name="nombre" required autoComplete="name" />
-          </label>
-          <label>
-            Correo
-            <input type="email" name="correo" required autoComplete="email" />
-          </label>
-          <label>
-            Mensaje
-            <textarea name="mensaje" rows="5" required />
-          </label>
-          <button type="submit">Enviar mensaje</button>
-        </form>
-      )}
-
-      <p className="contact-info">
-        hola@estudio.com<br />
-        +52 55 0000 0000
+      <p className="lead">
+        Hablemos de tu proyecto
+        <br />
+        Escríbeme por WhatsApp y agendamos una consulta o cotización. <br />
+        Atiendo proyectos en toda la Ciudad de México.
       </p>
+      <Link
+        className="contact-btn"
+        to="https://wa.me/+525538844578?text=Hola%2C%20me%20gustar%C3%ADa%20agendar%20una%20cita%20para%20una%20consulta%20o%20cotizaci%C3%B3n"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        Escribir por WhatsApp
+      </Link>
+      <div className="contact-info">
+        <p className="">Email: hache.mega@gmail.com</p>
+        <p className="">Instagram: @hache_mega</p>
+      </div>
     </section>
-  )
+  );
 }
