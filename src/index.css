@@ -218,7 +218,7 @@ dd {
   margin: 0 0 3rem;
   font-family: var(--serif);
   font-weight: 400;
-  font-size: clamp(3rem, 9vw, 6.5rem);
+  font-size: clamp(2.5rem, 4vw, 4.5rem);
   line-height: 1;
   letter-spacing: -0.015em;
 }
@@ -251,15 +251,6 @@ dd {
   width: 100%;
   background: linear-gradient(135deg, #e7e7e2, #d3d3cc);
   transition: filter 0.6s var(--ease);
-}
-.card--0 .card__image {
-  aspect-ratio: 4 / 5;
-}
-.card--1 .card__image {
-  aspect-ratio: 1 / 1;
-}
-.card--2 .card__image {
-  aspect-ratio: 4 / 3;
 }
 
 .card:hover .card__image {
@@ -300,75 +291,59 @@ dd {
   margin-top: 0;
 }
 
-.project__hero {
-  width: 100%;
-  aspect-ratio: 16 / 9;
-  margin: 0 0 3.5rem;
-  background: linear-gradient(135deg, #e7e7e2, #cfcfc8);
+.project__description {
+  padding: 1rem 0;
+}
+.project__description p {
+  margin: 0.5rem 0;
 }
 
-.project__body {
-  display: grid;
-  grid-template-columns: minmax(12rem, 16rem) minmax(0, 1fr);
-  gap: 3rem 4rem;
-  margin-bottom: 4rem;
-  align-items: start;
-}
-
-.project__facts {
-  display: grid;
-  gap: 1.15rem;
-}
-.project__facts dt {
-  color: var(--stone);
-  font-size: 0.8rem;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
-}
-.project__facts dd {
+.project__content {
+  columns: 2;
+  column-gap: 24px;
   font-family: var(--serif);
-  font-size: 1.15rem;
-  line-height: 1.3;
 }
 
-.project__notes {
-  margin: 1.6rem 0 0;
-  padding: 0;
-  list-style: none;
-}
-.project__notes li {
-  position: relative;
-  padding: 0.55rem 0 0.55rem 1.1rem;
-  border-top: 1px solid var(--line);
-  color: #3d3d39;
-}
-.project__notes li::before {
-  content: "";
-  position: absolute;
-  left: 0;
-  top: 1.05rem;
-  width: 5px;
-  height: 1px;
-  background: var(--ink);
+.project__content > * {
+  break-inside: avoid;
+  margin-bottom: 24px;
 }
 
-.project__gallery {
-  display: grid;
-  grid-template-columns: 1.4fr 1fr;
-  gap: 1.25rem;
-}
+.project__header,
+.project__hero,
 .project__shot {
-  background: linear-gradient(135deg, #e4e4de, #d0d0c9);
+  width: 100%;
 }
-.project__shot--0 {
-  grid-row: span 2;
-  aspect-ratio: 4 / 5;
+
+.project__hero img,
+.project__shot img {
+  display: block;
+  width: 100%;
+  height: auto;
 }
-.project__shot--1 {
+
+@media (max-width: 768px) {
+  .project__content {
+    columns: 1;
+  }
+}
+
+.card__image {
+  width: 100%;
   aspect-ratio: 4 / 3;
+  overflow: hidden;
 }
-.project__shot--2 {
-  aspect-ratio: 1 / 1;
+
+.card__image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.card__link:hover .card__image img {
+  transform: scale(1.04);
 }
 
 /* Servicios */
@@ -450,7 +425,7 @@ dd {
   font-size: 1.8rem;
 }
 .contact-info {
-  margin-top: 4rem;
+  margin: 4rem 0;
   color: var(--stone);
   display: flex;
   justify-content: center;
@@ -463,9 +438,6 @@ dd {
   .project__body {
     grid-template-columns: 1fr;
     gap: 2rem;
-  }
-  .project__gallery {
-    grid-template-columns: 1fr;
   }
   .project__shot--0 {
     grid-row: auto;

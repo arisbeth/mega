@@ -1,14 +1,18 @@
 const SERVICES = [
-  ['Diseño arquitectónico', 'Del concepto al proyecto ejecutivo, para obra nueva y ampliaciones.'],
-  ['Interiorismo', 'Espacios interiores, mobiliario y materiales pensados junto con la arquitectura.'],
-  ['Remodelación', 'Renovación de construcciones existentes respetando su carácter.'],
-  ['Dirección de obra', 'Supervisión y coordinación en sitio hasta la entrega.'],
-]
+  [
+    "Arquitectura y remodelación",
+    "Proyecto arquitectónico y ejecutivo para obra nueva, remodelaciones y renovaciones de casas, departamentos, espacios comerciales y de oficina",
+  ],
+  [
+    "Diseño y visualización",
+    "Propuestas de distribución y ambientes  cálidos y funcionales. Imágenes realistas para decidir con seguridad: ve cómo quedará tu espacio antes de iniciar la obra.",
+  ],
+];
 
 export default function Services() {
   return (
     <section className="container">
-      <h1 className="title">Servicios</h1>
+      <h1 className="title text-center">Servicios</h1>
       <dl className="services">
         {SERVICES.map(([name, text]) => (
           <div key={name} className="services__row">
@@ -18,5 +22,5 @@ export default function Services() {
         ))}
       </dl>
     </section>
-  )
+  );
 }

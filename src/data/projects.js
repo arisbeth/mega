@@ -1,106 +1,100 @@
 const PROJECTS = [
   {
-    slug: 'casa-en-la-montana',
-    name: 'Casa en la montaña',
-    meta: 'Residencial, 2024',
-    year: '2024',
-    type: 'Residencial',
-    location: 'Valle de Bravo',
-    area: '280 m²',
+    slug: "vivienda-estudio-apartamento",
+    name: "VIVIENDA ESTUDIO APARTAMENTO",
+    year: "2022",
+    type: "Residencial",
+    location: "Morelia, Michoacán",
     description:
-      'Una casa anclada al terreno, abierta al bosque y cerrada al viento. El proyecto organiza la vida cotidiana alrededor de un patio interior y una secuencia de terrazas que siguen la pendiente.',
-    notes: [
-      'Estructura de concreto aparente y madera local.',
-      'Orientación norte–sur para luz rasante y ventilación cruzada.',
-      'Cubiertas verdes que continúan el perfil del cerro.',
+      "Un recinto ligero para exposiciones temporales. La cubierta filtra el sol y convierte el interior en un recinto de penumbra, sombras y silencio.",
+    hero: "/images/projects/vivienda-estudio/hero.jpg",
+    gallery: [
+      "/images/projects/vivienda-estudio/gallery-01.jpg",
+      "/images/projects/vivienda-estudio/gallery-02.jpg",
+      "/images/projects/vivienda-estudio/gallery-03.jpg",
     ],
   },
   {
-    slug: 'pabellon-de-luz',
-    name: 'Pabellón de luz',
-    meta: 'Cultural, 2023',
-    year: '2023',
-    type: 'Cultural',
-    location: 'Ciudad de México',
-    area: '420 m²',
+    slug: "remodelacion-de-fachada-y-construccion-de-cisterna",
+    name: "REMODELACIÓN DE FACHADA Y CONSTRUCCION DE CISTERNA",
+    year: "2024",
+    type: "Remodelación y Construcción",
+    location: "Morelia, Michoacán",
     description:
-      'Un recinto ligero para exposiciones temporales. La cubierta filtra el sol y convierte el interior en un recinto de penumbra, sombras y silencio.',
-    notes: [
-      'Celosía de acero y vidrio laminado.',
-      'Planta libre adaptable a distintos montajes.',
-      'Umbral perimetral que media entre plaza y sala.',
+      "Remodelación de fachada y construcción de cisterna en vivienda unifamiliar.",
+    hero: "/images/projects/remodelacion-fachada/hero.jpg",
+    gallery: [
+      "/images/projects/remodelacion-fachada/gallery-01.jpg",
+      "/images/projects/remodelacion-fachada/gallery-02.jpg",
+      "/images/projects/remodelacion-fachada/gallery-03.jpg",
     ],
   },
   {
-    slug: 'oficinas-reforma',
-    name: 'Oficinas Reforma',
-    meta: 'Corporativo, 2023',
-    year: '2023',
-    type: 'Corporativo',
-    location: 'Paseo de la Reforma',
-    area: '1 150 m²',
-    description:
-      'Reconfiguración de una planta corporativa para privilegiar la luz natural, el silencio y recorridos claros. El programa se organiza en bandas de trabajo, reunión y descanso.',
-    notes: [
-      'Carpintería de roble y vidrio esmerilado.',
-      'Núcleo de servicios que libera la fachada.',
-      'Iluminación indirecta para jornadas largas.',
+    slug: "proyecto-torre-de-oficinas",
+    name: "PROYECTO TORRE DE OFICINAS",
+    year: "2022",
+    type: "Comercial",
+    location: "Morelia, Michoacán",
+    description: "Torre de oficinas en zona comercial de Morelia.",
+    hero: "/images/projects/torre-oficinas/hero.png",
+    gallery: [
+      "/images/projects/torre-oficinas/gallery-01.png",
+      "/images/projects/torre-oficinas/gallery-02.png",
+      "/images/projects/torre-oficinas/gallery-03.png",
+      "/images/projects/torre-oficinas/gallery-04.jpg",
+      "/images/projects/torre-oficinas/gallery-05.png",
     ],
   },
   {
-    slug: 'biblioteca-del-valle',
-    name: 'Biblioteca del valle',
-    meta: 'Público, 2022',
-    year: '2022',
-    type: 'Público',
-    location: 'Valle de Chalco',
-    area: '890 m²',
+    slug: "diseño-de-mobiliario-infantil",
+    name: "DISEÑO DE MOBILIARIO INFANTIL",
+    year: "2025",
+    type: "Mobiliario",
+    location: "Tlanepantla Estado de México",
     description:
-      'Una biblioteca de barrio pensada como plaza cubierta. Salas de lectura, taller y patio se encadenan bajo una cubierta continua que da sombra y reúne a la comunidad.',
-    notes: [
-      'Muros de block aparente y concreto pulido.',
-      'Sala infantil abierta al jardín posterior.',
-      'Circulación perimetral que evita pasillos cerrados.',
+      "Mobiliario solicitado por matrimonio de profesionistas que tuvieron a su primer hija.",
+    hero: "/images/projects/mobiliario-infantil/hero.png",
+    gallery: [
+      "/images/projects/mobiliario-infantil/gallery-01.png",
+      "/images/projects/mobiliario-infantil/gallery-02.png",
+      "/images/projects/mobiliario-infantil/gallery-03.png",
     ],
   },
   {
-    slug: 'casa-patio',
-    name: 'Casa patio',
-    meta: 'Residencial, 2021',
-    year: '2021',
-    type: 'Residencial',
-    location: 'Coyoacán',
-    area: '190 m²',
-    description:
-      'Casa urbana organizada alrededor de un patio central. Las habitaciones se abren al interior y se cierran a la calle, recuperando la intimidad de la vivienda tradicional.',
-    notes: [
-      'Patio con agua y una higuera existente.',
-      'Ladrillo recocido y pisos de pasta.',
-      'Habitaciones en planta alta con balcones al patio.',
+    slug: "diseño-de-mobiliario-y-cubiertas-de-cocina",
+    name: "DISEÑO DE MOBILIARIO Y CUBIERTAS DE COCINA",
+    year: "2026",
+    type: "Remodelación y Diseño de Mobiliario",
+    location: "Benito Juárez, Ciudad de México",
+
+    hero: "/images/projects/mobiliario-cocina/hero.png",
+    gallery: [
+      "/images/projects/mobiliario-cocina/gallery-01.png",
+      "/images/projects/mobiliario-cocina/gallery-02.png",
+      "/images/projects/mobiliario-cocina/gallery-03.png",
     ],
   },
   {
-    slug: 'taller-de-ceramica',
-    name: 'Taller de cerámica',
-    meta: 'Comercial, 2020',
-    year: '2020',
-    type: 'Comercial',
-    location: 'Tepoztlán',
-    area: '160 m²',
-    description:
-      'Un taller-showroom donde producir, exhibir y vender. La nave se abre al huerto y concentra hornos, mesas de trabajo y una sala de muestra bajo la misma cubierta.',
-    notes: [
-      'Nave de claro libre con luz cenital.',
-      'Piso de concreto bruñido para trabajo pesado.',
-      'Volumen de venta separado por un muro de barro.',
+    slug: "propuesta-casa-habitación-6x16-metros",
+    name: "PROPUESTA CASA HABITACIÓN 6X16 METROS",
+    year: "2026",
+    type: "Diseño Arquitectónico",
+    location: "Morelia, Michoacán",
+    hero: "/images/projects/propuesta-casa/hero.jpg",
+    gallery: [
+      "/images/projects/propuesta-casa/gallery-01.png",
+      "/images/projects/propuesta-casa/gallery-02.png",
+      "/images/projects/propuesta-casa/gallery-03.png",
+      "/images/projects/propuesta-casa/gallery-04.png",
+      "/images/projects/propuesta-casa/gallery-05.png",
     ],
   },
-]
+];
 
 export function getProjects() {
-  return PROJECTS
+  return PROJECTS;
 }
 
 export function getProject(slug) {
-  return PROJECTS.find((project) => project.slug === slug)
+  return PROJECTS.find((project) => project.slug === slug);
 }

@@ -1,9 +1,9 @@
-import { Link, useParams } from 'react-router-dom'
-import { getProject } from '../data/projects.js'
+import { Link, useParams } from "react-router-dom";
+import { getProject } from "../data/projects.js";
 
 export default function Project() {
-  const { slug } = useParams()
-  const project = getProject(slug)
+  const { slug } = useParams();
+  const project = getProject(slug);
 
   if (!project) {
     return (
@@ -13,61 +13,45 @@ export default function Project() {
           Volver a proyectos
         </Link>
       </section>
-    )
+    );
   }
 
   return (
     <article className="container container--wide project">
       <Link className="back" to="/proyectos">
-        Proyectos
+        &larr; Proyectos
       </Link>
-      <header className="project__header">
-        <h1 className="title">{project.name}</h1>
-        <p className="lead">{project.meta}</p>
-      </header>
 
-      <div className="project__hero" role="img" aria-label={`Imagen de ${project.name}`} />
+      <div className="project__content">
+        <header className="project__header">
+          <h1 className="title">{project.name}</h1>
+          <div className="project__description">
+            <p>{project.year}</p>
+            <p>{project.type}</p>
+            <p>{project.location}</p>
+            <p>{project.description}</p>
+          </div>
+        </header>
 
-      <div className="project__body">
-        <dl className="project__facts">
-          <div>
-            <dt>Ubicación</dt>
-            <dd>{project.location}</dd>
+        {project.hero && (
+          <div className="project__hero">
+            <img
+              src={project.hero}
+              alt={`Vista principal de ${project.name}`}
+            />
           </div>
-          <div>
-            <dt>Año</dt>
-            <dd>{project.year}</dd>
-          </div>
-          <div>
-            <dt>Tipo</dt>
-            <dd>{project.type}</dd>
-          </div>
-          <div>
-            <dt>Superficie</dt>
-            <dd>{project.area}</dd>
-          </div>
-        </dl>
+        )}
 
-        <div className="prose">
-          <p>{project.description}</p>
-          <ul className="project__notes">
-            {project.notes.map((note) => (
-              <li key={note}>{note}</li>
-            ))}
-          </ul>
-        </div>
-      </div>
-
-      <ul className="project__gallery">
-        {[0, 1, 2].map((i) => (
-          <li
-            key={i}
-            className={`project__shot project__shot--${i}`}
-            role="img"
-            aria-label={`Vista ${i + 1} de ${project.name}`}
-          />
+        {project.gallery?.map((image, i) => (
+          <div key={image} className={`project__shot project__shot--${i}`}>
+            <img
+              src={image}
+              alt={`${project.name} - Vista ${i + 1}`}
+              loading="lazy"
+            />
+          </div>
         ))}
-      </ul>
+      </div>
     </article>
-  )
+  );
 }
