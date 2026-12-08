@@ -2,7 +2,7 @@ export default function About() {
   return (
     <section className="container">
       <h1 className="title text-center">Acerca de</h1>
-      <div className="prose">
+      <div className="prose text-center">
         <p>
           Soy Héctor Medina Galindo arquitecto con más de ocho años de
           experiencia en proyectos de remodelación, obra nuevo y visualización
