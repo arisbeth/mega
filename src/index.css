@@ -1,3 +1,9 @@
+@font-face {
+  font-family: "Solway";
+  src: url("/fonts/solway-light.woff2") format("woff2");
+  font-style: normal;
+  font-display: swap;
+}
 :root {
   --paper: #fafaf8;
   --ink: #0a0a08;
@@ -23,7 +29,6 @@ body {
   background: var(--paper);
   color: var(--ink);
   font-family: var(--serif);
-  font-weight: 300;
   line-height: 1.6;
   -webkit-font-smoothing: antialiased;
   min-height: 100vh;
@@ -217,7 +222,7 @@ dd {
   margin: 0 0 3rem;
   font-family: var(--serif);
   font-weight: 400;
-  font-size: clamp(2.5rem, 4vw, 4.5rem);
+  font-size: clamp(1.5rem, 2vw, 2.75rem);
   line-height: 1;
   letter-spacing: -0.015em;
 }
@@ -262,8 +267,8 @@ dd {
 .card__name {
   margin: 1rem 0 0;
   font-family: var(--serif);
-  font-weight: 400;
-  font-size: 1.6rem;
+  font-weight: 300;
+  font-size: 1.05em;
   line-height: 1.2;
 }
 .card__meta {

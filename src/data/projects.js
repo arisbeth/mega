@@ -6,12 +6,13 @@ const PROJECTS = [
     type: "Residencial",
     location: "Morelia, Michoacán",
     description:
-      "Un recinto ligero para exposiciones temporales. La cubierta filtra el sol y convierte el interior en un recinto de penumbra, sombras y silencio.",
+      "Este proyecto combina una arquitectura contemporánea de líneas limpias con una fuerte conexión visual y natural con su entorno boscoso y montañoso. En acabado blanco, elevado sobre un terreno inclinado con vistas abiertas hacia el paisaje natural y arbolado.",
     hero: "/images/projects/vivienda-estudio/hero.jpg",
     gallery: [
       "/images/projects/vivienda-estudio/gallery-01.jpg",
       "/images/projects/vivienda-estudio/gallery-02.jpg",
       "/images/projects/vivienda-estudio/gallery-03.jpg",
+      "/images/projects/vivienda-estudio/gallery-04.jpg",
     ],
   },
   {
