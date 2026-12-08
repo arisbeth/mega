@@ -11,8 +11,20 @@ export default function Contact() {
         Atiendo proyectos en toda la Ciudad de México.
       </p> */}
       <div className="contact-info">
-        <p className="">Instagram: @hache_mega</p>
-        <p className="">Email: hector92mega@gmail.com</p>
+        <Link
+          className=""
+          to="https://www.instagram.com/hache_mega/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Instagram: @hache_mega
+        </Link>
+        <Link
+          className=""
+          to="mailto:hector92mega@gmail.com?subject=Consulta%20|%20Cotizaci%C3%B3n&body=Hola%2C%20me%20gustar%C3%ADa%20agendar%20una%20cita%20para%20una%20consulta%20o%20cotizaci%C3%B3n"
+        >
+          Email: hector92mega@gmail.com
+        </Link>
       </div>
       <Link
         className="contact-btn"
