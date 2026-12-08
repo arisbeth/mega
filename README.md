@@ -4,12 +4,12 @@ Website Architecture Portfolio
 
 React + Vite + React Router + Framer Motion.
 
-## Comands
+<!--## Comands
 
-- `npm install` install dependencies
+ - `npm install` install dependencies
 - `npm run dev` local server
 - `npm run build` compile prod /dist
-- `npm run preview` preview build
+- `npm run preview` preview build -->
 
 ## Especial Components
 
