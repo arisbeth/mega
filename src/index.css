@@ -350,6 +350,17 @@ dd {
   transform: scale(1.04);
 }
 
+/* About */
+
+.photo-about {
+  display: block;
+  margin: 0 auto 2rem;
+  width: 12rem;
+
+  height: auto;
+  border-radius: 50%;
+}
+
 /* Servicios */
 
 .services__row {

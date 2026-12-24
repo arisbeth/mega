@@ -3,6 +3,11 @@ export default function About() {
     <section className="container">
       <h1 className="title text-center">Acerca de</h1>
       <div className="prose text-center">
+        <img
+          src="/images/photo_hector_medina.jpeg"
+          alt="Héctor Medina Galindo"
+          className="photo-about"
+        />
         <p>
           Soy Héctor Medina Galindo arquitecto con más de ocho años de
           experiencia en proyectos de remodelación, obra nuevo y visualización
